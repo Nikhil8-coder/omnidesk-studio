@@ -1,0 +1,1 @@
+{ "framework": "vite", "rewrites": [{ "source": "/api/shares/:id", "destination": "/api/shares?id=:id" }] }

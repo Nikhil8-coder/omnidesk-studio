@@ -1,0 +1,8 @@
+services:
+  omnidesk:
+    build: .
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./server/data:/app/server/data
+    restart: unless-stopped

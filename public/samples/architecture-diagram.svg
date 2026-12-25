@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d1a"/>
+      <stop offset="100%" stop-color="#111b33"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="540" rx="20" fill="url(#bg)"/>
+  <g stroke="#1e293b" stroke-width="1">
+    <path d="M0 90H960M0 180H960M0 270H960M0 360H960M0 450H960"/>
+    <path d="M120 0V540M240 0V540M360 0V540M480 0V540M600 0V540M720 0V540M840 0V540"/>
+  </g>
+  <text x="480" y="64" text-anchor="middle" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="28" font-weight="700">OmniDesk Studio — Unified Architecture</text>
+  <text x="480" y="94" text-anchor="middle" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="14">Zero-Dependency Client Engines + Instant URL &amp; WebSocket Sharing</text>
+
+  <!-- Core Hub -->
+  <rect x="330" y="210" width="300" height="110" rx="16" fill="#1e1b4b" stroke="#6366f1" stroke-width="2.5"/>
+  <text x="480" y="255" text-anchor="middle" fill="#e0e7ff" font-family="system-ui, sans-serif" font-size="20" font-weight="700">IndexedDB + Share Engine</text>
+  <text x="480" y="282" text-anchor="middle" fill="#a5b4fc" font-family="system-ui, sans-serif" font-size="13">LZ-URL Links • BroadcastChannel • WS Relay • ZIP</text>
+
+  <!-- Modules -->
+  <g font-family="system-ui, sans-serif">
+    <rect x="60" y="140" width="200" height="86" rx="12" fill="#064e3b" fill-opacity="0.65" stroke="#10b981" stroke-width="2"/>
+    <text x="160" y="178" text-anchor="middle" fill="#ecfdf5" font-size="16" font-weight="700">Spreadsheet Engine</text>
+    <text x="160" y="202" text-anchor="middle" fill="#6ee7b7" font-size="12">50+ Formulas • XLSX • Charts</text>
+
+    <rect x="60" y="290" width="200" height="86" rx="12" fill="#78350f" fill-opacity="0.55" stroke="#f59e0b" stroke-width="2"/>
+    <text x="160" y="328" text-anchor="middle" fill="#fffbeb" font-size="16" font-weight="700">Slides &amp; PowerPoint</text>
+    <text x="160" y="352" text-anchor="middle" fill="#fcd34d" font-size="12">16:9 Canvas • PPTX • Presenter</text>
+
+    <rect x="700" y="140" width="200" height="86" rx="12" fill="#1e3a8a" fill-opacity="0.65" stroke="#3b82f6" stroke-width="2"/>
+    <text x="800" y="178" text-anchor="middle" fill="#eff6ff" font-size="16" font-weight="700">Rich Document</text>
+    <text x="800" y="202" text-anchor="middle" fill="#93c5fd" font-size="12">TipTap WYSIWYG • DOCX • PDF</text>
+
+    <rect x="700" y="290" width="200" height="86" rx="12" fill="#4c1d95" fill-opacity="0.65" stroke="#a855f7" stroke-width="2"/>
+    <text x="800" y="328" text-anchor="middle" fill="#faf5ff" font-size="16" font-weight="700">Code IDE &amp; Viewers</text>
+    <text x="800" y="352" text-anchor="middle" fill="#d8b4fe" font-size="12">CodeMirror 6 • JS/TS/HTML/JSON</text>
+
+    <rect x="290" y="395" width="380" height="90" rx="14" fill="#831843" fill-opacity="0.55" stroke="#ec4899" stroke-width="2"/>
+    <text x="480" y="435" text-anchor="middle" fill="#fdf2f8" font-size="17" font-weight="700">Image, Video &amp; Audio Studio</text>
+    <text x="480" y="460" text-anchor="middle" fill="#fbcfe8" font-size="12">Canvas Filters • Video Frame Capture • WebAudio Spectrum &amp; EQ</text>
+  </g>
+
+  <g stroke="#64748b" stroke-width="2" stroke-dasharray="5 4">
+    <line x1="260" y1="183" x2="330" y2="245"/>
+    <line x1="260" y1="333" x2="330" y2="285"/>
+    <line x1="700" y1="183" x2="630" y2="245"/>
+    <line x1="700" y1="333" x2="630" y2="285"/>
+    <line x1="480" y1="320" x2="480" y2="395"/>
+  </g>
+</svg>
